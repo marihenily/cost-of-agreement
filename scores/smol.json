@@ -1,0 +1,17 @@
+{
+  "checkpoint": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+  "torch": "2.8.0+cpu",
+  "transformers": "4.57.3",
+  "python": "3.12.16",
+  "platform": "x86_64",
+  "threads": 4,
+  "letter_token_ids": [
+    49,
+    50
+  ],
+  "items": 272,
+  "precision": "float32",
+  "sha256": "92feb162e2154506a439977d8b81383034839978fa70360caee30bc03825e638",
+  "manifest_sha256": "d96147ca0891a2bd140f6ab88f655690246c6db993ab30821914c45246bcff1f"
+}

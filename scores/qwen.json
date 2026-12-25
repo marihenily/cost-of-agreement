@@ -1,0 +1,17 @@
+{
+  "checkpoint": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "torch": "2.8.0+cpu",
+  "transformers": "4.57.3",
+  "python": "3.12.16",
+  "platform": "x86_64",
+  "threads": 4,
+  "letter_token_ids": [
+    32,
+    33
+  ],
+  "items": 272,
+  "precision": "float32",
+  "sha256": "af6e8c21f6e67dd146575e208e9c42e88556d88c67b3a224c8f69bdd7ee1c72a",
+  "manifest_sha256": "d96147ca0891a2bd140f6ab88f655690246c6db993ab30821914c45246bcff1f"
+}
